@@ -1,7 +1,11 @@
 Graph
 
-1. Graph Basic Structure.  :- Graph.java
+1. Graph
+    Basic Structure : Graph.java 
+    DFS and BFS : GraphTraversal.java
 
-    1.1 Adjacency List
+2. DP
+   Coin Change Problem : CoinChangeProblem.java
+   Sub Set Problem : SubSet.java
 
-    1.2 Adjacency Matrix
+
